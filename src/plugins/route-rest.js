@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Replays a saved plan against the live map and defers unsafe throws.
 import { areaRestrictions } from './area-rules.js';
 import { linkWorld } from './link-world.js';

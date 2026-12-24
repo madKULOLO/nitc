@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // A hack of the New Year sleigh, a joke on classic portal rules: a 5-minute
 // cooldown between hacks and a burnout after 4 hacks in 4 hours. The loot is
 // festive and imaginary — nothing reaches the game.

@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Подготовка проверки перед выходом: берём источники оставшихся бросков из плана.
 // Сначала используем свежий кэш, новые запросы ограничиваем бюджетом и паузой API.
 export const KEY_MAX_AGE = 120000;

@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Подбор вложенных слоёв или полей внутри нарисованной области. Источники: контур,
 // снимок порталов, линков и полей, запас ключей и общие правила бросков Netgress.
 import { AREA_DEADLINE, denseFields, deepFields, starFields } from './area-fields.js';

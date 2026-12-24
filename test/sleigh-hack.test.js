@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BURNOUT_MS, COOLDOWN_MS, hackOutcome, recentHacks, waitText } from '../src/ui/sleigh-hack.js';

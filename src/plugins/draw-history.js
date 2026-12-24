@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // A bounded, in-memory history for one drawing. Only user edits push a step.
 export function createDrawHistory(keyOf, limit = 50) {
   const entries = [];

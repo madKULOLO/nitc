@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // New Year dress-up, 15 Dec – 8 Jan local time: a dark base map, a Santa hat on the logo,
 // snow caps on the floating panels, garlands of lights, the tracker's pins in Santa hats,
 // a greeting once a day from 25 Dec on (earlier it would only

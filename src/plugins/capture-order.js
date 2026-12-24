@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Порядок обхода целей захвата перед первым броском. Берём список целей,
 // точки начала и конца и функцию расстояния; дорожный граф не используется.
 export function captureOrder(portals, start, end, distance) {

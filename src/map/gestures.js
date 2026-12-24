@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Two-finger gestures under leaflet-rotate, kept as smooth as a plain pinch.
 //
 // Its pinch handler settles the zoom to a whole level on every finger move

@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Classic link and field rules shared by the planners: link range (base·L⁴,
 // reachable only from a portal with all 8 resonators), the outgoing-link limit,
 // "under a field" tests on the sphere and which fields a throw closes. Base

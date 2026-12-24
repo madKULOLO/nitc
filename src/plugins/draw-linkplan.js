@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Link plan: what building the plan on screen takes. The drawing has no link
 // directions, so they are chosen here: a link goes toward the end more plan
 // links meet at — the anchors collect the keys, the outgoing links stay on the

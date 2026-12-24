@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Crossings: where the plan on screen crosses links already on the map — a
 // planned link over an existing one can't be thrown. Each crossing gets a red
 // cross (crosses a few pixels apart merge into one with a count). The badge in

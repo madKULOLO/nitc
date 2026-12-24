@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Plans: a directory of drawings for the draw tools. One drawing state is never
 // enough — you sketch fields in one place, later something unrelated elsewhere,
 // then want the first variant back. A plan is one such independent drawing:

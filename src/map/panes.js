@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Leaflet positions markers in screen coordinates; vectors and custom canvases
 // use layer coordinates. Mixing both in one pane applies the bearing twice to
 // marker icons or not at all to geometry.

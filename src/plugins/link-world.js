@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Combines a plan with the map snapshot, including undrawn triangles that
 // close when a planned throw meets two sides already on the map.
 import { coordKey, fieldSize, fieldTest, pairKey, validPoint } from '../game/link-rules.js';

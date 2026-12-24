@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Checks proposed throws against the loaded links, fields and outgoing slots.
 import { arcsCross, greatArc } from '../map/geo.js';
 import { BASE_OUTGOING_LIMIT, coordKey, fieldTest, latLng, linkKey, outgoingLinks, validPoint } from '../game/link-rules.js';

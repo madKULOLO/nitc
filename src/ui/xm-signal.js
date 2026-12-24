@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // A tap on the New Year sleigh hacks it: an XM ring on the sleigh, a small
 // salute in both factions' colours, and the scanner's verdict. Cooldown and
 // burnout follow the classic portal rules (sleigh-hack.js). Looks only.

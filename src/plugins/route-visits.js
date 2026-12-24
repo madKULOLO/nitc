@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Add preparation and key visits around the existing order; never reorder links.
 export function routeVisits(steps, { done = new Set(), faction, freeKeys, prepare = true } = {}) {
   const visits = new Map(steps.map((step) => [step, { before: [], here: [] }]));

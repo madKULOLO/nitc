@@ -1,3 +1,4 @@
+/* Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)). */
 /* XM is decorative: only the painted target accepts pointers. */
 .xm-sky { position: absolute; inset: 0; overflow: hidden; z-index: 951; pointer-events: none; }
 .xm-target { appearance: none; border: 0; padding: 0; margin: 0; background: none; pointer-events: none; }

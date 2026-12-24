@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Read-only intel endpoints. bbox order is west,south,east,north. These return
 // raw API JSON; the adapter turns it into the internal model.
 import { api } from './client.js';

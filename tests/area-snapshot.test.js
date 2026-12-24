@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createCooldown } from '../src/api/retry-after.js';

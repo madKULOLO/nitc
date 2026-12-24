@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Checks the remaining route using server portal details and the agent's keys.
 // A missing measurement is shown separately from a confirmed obstacle.
 export function routeCheck(plan, done, details, readKey, faction) {

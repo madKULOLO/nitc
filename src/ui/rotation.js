@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Общий блок навигации Leaflet: геопозиция, масштаб и компас. Угол хранит карта;
 // стрелка компаса обновляется по событию rotate, а не только при вводе с кнопки.
 import L from 'leaflet';

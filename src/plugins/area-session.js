@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Хранение черновика области в браузере и кнопки работы с ним. В localStorage
 // остаются только вершины и параметры поиска; полноту карты проверяем по bbox и LOD.
 const KEY = 'nitc.area.draft';

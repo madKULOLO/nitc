@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // The map view: full-screen Leaflet with floating overlays, laid out the way
 // IITC players expect: map tools on the left, information on the right.
 //   top-left    : identity plate — "☰ NITC" menu (plugins, account) + email;

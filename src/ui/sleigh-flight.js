@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 const FLIGHT_MS = 5200;
 export const sleighInputBusy = ({ active, drawMode }) => drawMode || (active != null && active !== 'draw');
 

@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Перенос рассчитанного порядка бросков в копию фигур плана. Источники — черновик,
 // стороны линков, остановки маршрута и выбранные цели захвата.
 export function pinAreaPlan(draft, steps, capture = []) {

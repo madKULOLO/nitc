@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Own portal keys (/v1/intel/me/keys): the whole set, every page, replaced
 // wholesale on each reload. "No key for this portal" is only certain once all
 // pages are in (`ready`). Personal data: kept in memory only, never stored.

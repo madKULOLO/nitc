@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Link run: the plan's steps (draw-linkorder.js) walked on the ground. A
 // plate at the bottom shows one step: its portal, the links to throw from it
 // (each ticked once thrown), the fields it closes, how far it is and the

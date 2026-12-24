@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 import { areaCovered } from './area-session.js';
 
 const DETAIL_ZOOM = 15;

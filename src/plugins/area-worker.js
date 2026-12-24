@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Воркер планировщика области. Получает контур, снимок карты, запас ключей
 // и параметры правил от интерфейса. Передаёт их в planArea и возвращает
 // прогресс и итог, чтобы расчёт не блокировал карту.

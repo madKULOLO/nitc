@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 export function retryAfterSeconds(header, now = Date.now()) {
   if (!header) return 0;
   if (/^\d+$/.test(header.trim())) {

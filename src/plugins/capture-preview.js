@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 import { coordKey, validPoint } from '../game/link-rules.js';
 import { areaCovered } from './area-session.js';
 import { orderSteps } from './draw-linkorder.js';

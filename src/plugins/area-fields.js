@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Поиск плотных полей на снимке карты и подбор порядка бросков. Учитываем готовые
 // стороны, исходящие линки и покрытие полями; дальность и ключи влияют на ранжирование.
 // Searches candidate triangles and schedules throws against a map snapshot.

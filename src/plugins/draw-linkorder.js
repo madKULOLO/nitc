@@ -1,3 +1,4 @@
+// Attribution for original additions by madKULOLO only: see repository-root NOTICE.md (GPLv3 section 7(b)).
 // Link order: the steps the link plan (draw-linkplan.js) is built in. A step
 // is one portal and every link thrown from it — an agent comes, throws them
 // all, moves on. The rule that orders them: no link goes out from under a
